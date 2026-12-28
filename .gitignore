@@ -1,0 +1,13 @@
+venv/
+/venv
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.coverage
+results/*
+!results/.gitkeep
+build/
+cmake-cache/
+*.log
+ns3
