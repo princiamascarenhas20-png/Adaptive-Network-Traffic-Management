@@ -7,6 +7,8 @@ def calculate_average(values):
         return 0
 
     return sum(values) / len(values)
+def calculate_total(values):
+        return sum(values)
 
 
 def analyse_flow_metrics():
